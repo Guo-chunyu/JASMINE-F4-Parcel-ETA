@@ -1,0 +1,1168 @@
+{
+  "scope": "aggregate local validation only",
+  "ablations": [
+    {
+      "name": "A0_best_single_lgbm_raw",
+      "splits": {
+        "roll_aug25": {
+          "ME": 44.65475978362309,
+          "pen_ontime": 237.65218279040167,
+          "pen_severe": 259.7741864495225,
+          "B": 282.3069425740248,
+          "A": 542.0811290235473,
+          "on_ok": 1,
+          "sev_ok": 0
+        },
+        "roll_sep03": {
+          "ME": 57.21055193954774,
+          "pen_ontime": 10.220243845839306,
+          "pen_severe": 64.61657618823418,
+          "B": 67.43079578538705,
+          "A": 132.04737197362124,
+          "on_ok": 6,
+          "sev_ok": 1
+        },
+        "hold_sep12": {
+          "ME": 58.23203768718156,
+          "pen_ontime": 16.297811807484074,
+          "pen_severe": 74.68206532513332,
+          "B": 74.52984949466563,
+          "A": 149.21191481979895,
+          "on_ok": 5,
+          "sev_ok": 1
+        },
+        "pooled_oof": {
+          "ME": 53.71714560325822,
+          "pen_ontime": 62.93810175548087,
+          "pen_severe": 135.45962011702693,
+          "B": 116.65524735873909,
+          "A": 252.114867475766,
+          "on_ok": 3,
+          "sev_ok": 0
+        }
+      }
+    },
+    {
+      "name": "A1_6fam_stack_raw",
+      "splits": {
+        "roll_aug25": {
+          "ME": 57.405207540336846,
+          "pen_ontime": 107.11679262671623,
+          "pen_severe": 162.58042311532813,
+          "B": 164.52200016705308,
+          "A": 327.1024232823812,
+          "on_ok": 4,
+          "sev_ok": 1
+        },
+        "roll_sep03": {
+          "ME": 52.662789510164004,
+          "pen_ontime": 16.02793950390591,
+          "pen_severe": 73.67969921249299,
+          "B": 68.69072901406992,
+          "A": 142.37042822656292,
+          "on_ok": 6,
+          "sev_ok": 1
+        },
+        "hold_sep12": {
+          "ME": 53.6093813213634,
+          "pen_ontime": 26.485185313635693,
+          "pen_severe": 79.25149155334324,
+          "B": 80.0945666349991,
+          "A": 159.34605818834234,
+          "on_ok": 5,
+          "sev_ok": 1
+        },
+        "pooled_oof": {
+          "ME": 54.445542305318014,
+          "pen_ontime": 29.67115025405803,
+          "pen_severe": 106.27224812276947,
+          "B": 84.11669255937605,
+          "A": 190.38894068214552,
+          "on_ok": 4,
+          "sev_ok": 0
+        }
+      }
+    },
+    {
+      "name": "A2_wo_stage2_tail_clf",
+      "splits": {
+        "roll_aug25": {
+          "ME": 95.35409607366245,
+          "pen_ontime": 5.025070048665425,
+          "pen_severe": 28.2578651546341,
+          "B": 100.37916612232787,
+          "A": 128.63703127696198,
+          "on_ok": 7,
+          "sev_ok": 6
+        },
+        "roll_sep03": {
+          "ME": 40.420835340160295,
+          "pen_ontime": 60.65237946877144,
+          "pen_severe": 95.51162224595845,
+          "B": 101.07321480893174,
+          "A": 196.5848370548902,
+          "on_ok": 4,
+          "sev_ok": 0
+        },
+        "hold_sep12": {
+          "ME": 54.591336358828784,
+          "pen_ontime": 22.465081449301373,
+          "pen_severe": 37.561760931003285,
+          "B": 77.05641780813016,
+          "A": 114.61817873913344,
+          "on_ok": 6,
+          "sev_ok": 4
+        },
+        "pooled_oof": {
+          "ME": 62.185759986844204,
+          "pen_ontime": 2.5679078555203017,
+          "pen_severe": 44.37290448282167,
+          "B": 64.75366784236451,
+          "A": 109.12657232518617,
+          "on_ok": 7,
+          "sev_ok": 2
+        }
+      }
+    },
+    {
+      "name": "A3_wo_invshare_and_drift3d",
+      "splits": {
+        "roll_aug25": {
+          "ME": 83.88971578865326,
+          "pen_ontime": 9.283291549918914,
+          "pen_severe": 34.43466602504952,
+          "B": 93.17300733857218,
+          "A": 127.6076733636217,
+          "on_ok": 7,
+          "sev_ok": 4
+        },
+        "roll_sep03": {
+          "ME": 39.67171538296324,
+          "pen_ontime": 67.57488975549313,
+          "pen_severe": 118.87400715350857,
+          "B": 107.24660513845637,
+          "A": 226.12061229196496,
+          "on_ok": 2,
+          "sev_ok": 0
+        },
+        "hold_sep12": {
+          "ME": 52.93547846694807,
+          "pen_ontime": 34.11300825126967,
+          "pen_severe": 41.55911329788184,
+          "B": 87.04848671821773,
+          "A": 128.60760001609958,
+          "on_ok": 6,
+          "sev_ok": 4
+        },
+        "pooled_oof": {
+          "ME": 57.836965107315876,
+          "pen_ontime": 8.04915748951296,
+          "pen_severe": 54.263791713543654,
+          "B": 65.88612259682884,
+          "A": 120.1499143103725,
+          "on_ok": 7,
+          "sev_ok": 1
+        }
+      }
+    },
+    {
+      "name": "A4_wo_overcomp_relax",
+      "splits": {
+        "roll_aug25": {
+          "ME": 95.53535603489314,
+          "pen_ontime": 5.190974782480485,
+          "pen_severe": 27.97866347565723,
+          "B": 100.72633081737362,
+          "A": 128.70499429303084,
+          "on_ok": 7,
+          "sev_ok": 6
+        },
+        "roll_sep03": {
+          "ME": 47.44824753759039,
+          "pen_ontime": 23.121102781573533,
+          "pen_severe": 49.21939916285963,
+          "B": 70.56935031916393,
+          "A": 119.78874948202356,
+          "on_ok": 6,
+          "sev_ok": 3
+        },
+        "hold_sep12": {
+          "ME": 57.199702572384325,
+          "pen_ontime": 15.5313941778496,
+          "pen_severe": 32.87187726072909,
+          "B": 72.73109675023393,
+          "A": 105.60297401096302,
+          "on_ok": 7,
+          "sev_ok": 4
+        },
+        "pooled_oof": {
+          "ME": 65.57825259230074,
+          "pen_ontime": 0.0,
+          "pen_severe": 31.561097603379636,
+          "B": 65.57825259230074,
+          "A": 97.13935019568038,
+          "on_ok": 8,
+          "sev_ok": 4
+        }
+      }
+    },
+    {
+      "name": "A5_wo_fold0_inner_oot",
+      "splits": {
+        "roll_aug25": {
+          "ME": 54.67345478904522,
+          "pen_ontime": 79.55105144618113,
+          "pen_severe": 112.67067944235541,
+          "B": 134.22450623522636,
+          "A": 246.89518567758176,
+          "on_ok": 6,
+          "sev_ok": 4
+        },
+        "roll_sep03": {
+          "ME": 40.42099925494588,
+          "pen_ontime": 60.698367726051416,
+          "pen_severe": 95.54145826235958,
+          "B": 101.1193669809973,
+          "A": 196.6608252433569,
+          "on_ok": 4,
+          "sev_ok": 0
+        },
+        "hold_sep12": {
+          "ME": 54.74245245308353,
+          "pen_ontime": 22.36996182580392,
+          "pen_severe": 37.5444432596097,
+          "B": 77.11241427888746,
+          "A": 114.65685753849715,
+          "on_ok": 7,
+          "sev_ok": 4
+        },
+        "pooled_oof": {
+          "ME": 49.7690418479101,
+          "pen_ontime": 30.5372430974743,
+          "pen_severe": 76.51240483660234,
+          "B": 80.3062849453844,
+          "A": 156.81868978198673,
+          "on_ok": 5,
+          "sev_ok": 3
+        }
+      }
+    },
+    {
+      "name": "A6_full_v5_grandmaster",
+      "splits": {
+        "roll_aug25": {
+          "ME": 95.53535603489314,
+          "pen_ontime": 5.190974782480485,
+          "pen_severe": 27.97866347565723,
+          "B": 100.72633081737362,
+          "A": 128.70499429303084,
+          "on_ok": 7,
+          "sev_ok": 6
+        },
+        "roll_sep03": {
+          "ME": 40.42099925494588,
+          "pen_ontime": 60.698367726051416,
+          "pen_severe": 95.54145826235958,
+          "B": 101.1193669809973,
+          "A": 196.6608252433569,
+          "on_ok": 4,
+          "sev_ok": 0
+        },
+        "hold_sep12": {
+          "ME": 54.74245245308353,
+          "pen_ontime": 22.36996182580392,
+          "pen_severe": 37.5444432596097,
+          "B": 77.11241427888746,
+          "A": 114.65685753849715,
+          "on_ok": 7,
+          "sev_ok": 4
+        },
+        "pooled_oof": {
+          "ME": 62.29391745233619,
+          "pen_ontime": 2.4681226825953306,
+          "pen_severe": 44.203360591829494,
+          "B": 64.76204013493152,
+          "A": 108.96540072676102,
+          "on_ok": 7,
+          "sev_ok": 2
+        }
+      }
+    },
+    {
+      "name": "F0_full_same_calibration",
+      "splits": {
+        "roll_aug25": {
+          "ME": 54.67345478904522,
+          "pen_ontime": 79.55105144618113,
+          "pen_severe": 112.67067944235541,
+          "B": 134.22450623522636,
+          "A": 246.89518567758176,
+          "on_ok": 6,
+          "sev_ok": 4
+        },
+        "roll_sep03": {
+          "ME": 40.42099925494588,
+          "pen_ontime": 60.698367726051416,
+          "pen_severe": 95.54145826235958,
+          "B": 101.1193669809973,
+          "A": 196.6608252433569,
+          "on_ok": 4,
+          "sev_ok": 0
+        },
+        "hold_sep12": {
+          "ME": 54.74245245308353,
+          "pen_ontime": 22.36996182580392,
+          "pen_severe": 37.5444432596097,
+          "B": 77.11241427888746,
+          "A": 114.65685753849715,
+          "on_ok": 7,
+          "sev_ok": 4
+        },
+        "pooled_oof": {
+          "ME": 49.7690418479101,
+          "pen_ontime": 30.5372430974743,
+          "pen_severe": 76.51240483660234,
+          "B": 80.3062849453844,
+          "A": 156.81868978198673,
+          "on_ok": 5,
+          "sev_ok": 3
+        }
+      },
+      "models": [
+        "lgbm",
+        "xgb_q",
+        "catboost_q",
+        "hgbr",
+        "torch_nn",
+        "linear_quantile"
+      ],
+      "comparison_scope": "same fixed calibration; no inner-fold warm start for ALL family variants; compare mature OOT folds"
+    },
+    {
+      "name": "F_single_lgbm_same_calibration",
+      "splits": {
+        "roll_aug25": {
+          "ME": 42.1074360029275,
+          "pen_ontime": 196.1516104917826,
+          "pen_severe": 209.1160024013164,
+          "B": 238.2590464947101,
+          "A": 447.3750488960265,
+          "on_ok": 4,
+          "sev_ok": 2
+        },
+        "roll_sep03": {
+          "ME": 47.89568300567362,
+          "pen_ontime": 41.02582109678853,
+          "pen_severe": 77.96744234394708,
+          "B": 88.92150410246215,
+          "A": 166.88894644640925,
+          "on_ok": 4,
+          "sev_ok": 0
+        },
+        "hold_sep12": {
+          "ME": 59.9919654555666,
+          "pen_ontime": 13.332864938288946,
+          "pen_severe": 30.458021604172583,
+          "B": 73.32483039385555,
+          "A": 103.78285199802814,
+          "on_ok": 7,
+          "sev_ok": 4
+        },
+        "pooled_oof": {
+          "ME": 50.32723690110032,
+          "pen_ontime": 54.30672378672042,
+          "pen_severe": 102.67547956123494,
+          "B": 104.63396068782075,
+          "A": 207.30944024905568,
+          "on_ok": 5,
+          "sev_ok": 1
+        }
+      },
+      "models": [
+        "lgbm"
+      ],
+      "comparison_scope": "same fixed calibration; no inner-fold warm start for ALL family variants; compare mature OOT folds"
+    },
+    {
+      "name": "F_single_xgb_q_same_calibration",
+      "splits": {
+        "roll_aug25": {
+          "ME": 71.53804080659299,
+          "pen_ontime": 92.69650494027431,
+          "pen_severe": 109.15081331865721,
+          "B": 164.2345457468673,
+          "A": 273.38535906552454,
+          "on_ok": 7,
+          "sev_ok": 4
+        },
+        "roll_sep03": {
+          "ME": 57.720315423121264,
+          "pen_ontime": 4.510505931450693,
+          "pen_severe": 42.08945948977423,
+          "B": 62.23082135457196,
+          "A": 104.32028084434619,
+          "on_ok": 5,
+          "sev_ok": 4
+        },
+        "hold_sep12": {
+          "ME": 68.46156981401109,
+          "pen_ontime": 0.0,
+          "pen_severe": 15.178554664814746,
+          "B": 68.46156981401109,
+          "A": 83.64012447882583,
+          "on_ok": 8,
+          "sev_ok": 4
+        },
+        "pooled_oof": {
+          "ME": 65.69030798609401,
+          "pen_ontime": 22.79868817450331,
+          "pen_severe": 50.84682697551901,
+          "B": 88.48899616059732,
+          "A": 139.33582313611635,
+          "on_ok": 7,
+          "sev_ok": 4
+        }
+      },
+      "models": [
+        "xgb_q"
+      ],
+      "comparison_scope": "same fixed calibration; no inner-fold warm start for ALL family variants; compare mature OOT folds"
+    },
+    {
+      "name": "F_single_catboost_q_same_calibration",
+      "splits": {
+        "roll_aug25": {
+          "ME": 50.442287837106505,
+          "pen_ontime": 76.51433274263164,
+          "pen_severe": 116.31019514802965,
+          "B": 126.95662057973814,
+          "A": 243.26681572776778,
+          "on_ok": 4,
+          "sev_ok": 3
+        },
+        "roll_sep03": {
+          "ME": 54.953817353778305,
+          "pen_ontime": 10.014289377425879,
+          "pen_severe": 41.35691320773862,
+          "B": 64.96810673120419,
+          "A": 106.3250199389428,
+          "on_ok": 7,
+          "sev_ok": 2
+        },
+        "hold_sep12": {
+          "ME": 61.52276751906359,
+          "pen_ontime": 11.913042460010793,
+          "pen_severe": 27.317226376017082,
+          "B": 73.43580997907438,
+          "A": 100.75303635509147,
+          "on_ok": 7,
+          "sev_ok": 5
+        },
+        "pooled_oof": {
+          "ME": 55.85491136971879,
+          "pen_ontime": 3.5954671666784677,
+          "pen_severe": 57.04856450083834,
+          "B": 59.45037853639726,
+          "A": 116.49894303723559,
+          "on_ok": 6,
+          "sev_ok": 1
+        }
+      },
+      "models": [
+        "catboost_q"
+      ],
+      "comparison_scope": "same fixed calibration; no inner-fold warm start for ALL family variants; compare mature OOT folds"
+    },
+    {
+      "name": "F_single_hgbr_same_calibration",
+      "splits": {
+        "roll_aug25": {
+          "ME": 48.810091040021916,
+          "pen_ontime": 151.601808565715,
+          "pen_severe": 169.79817449556992,
+          "B": 200.41189960573692,
+          "A": 370.2100741013069,
+          "on_ok": 4,
+          "sev_ok": 3
+        },
+        "roll_sep03": {
+          "ME": 50.42614941925041,
+          "pen_ontime": 24.3375589892848,
+          "pen_severe": 69.12549988533918,
+          "B": 74.76370840853521,
+          "A": 143.8892082938744,
+          "on_ok": 5,
+          "sev_ok": 1
+        },
+        "hold_sep12": {
+          "ME": 60.863134438665696,
+          "pen_ontime": 17.72114101032812,
+          "pen_severe": 32.42857269245181,
+          "B": 78.58427544899382,
+          "A": 111.01284814144563,
+          "on_ok": 7,
+          "sev_ok": 4
+        },
+        "pooled_oof": {
+          "ME": 53.55963049480303,
+          "pen_ontime": 37.083615403884664,
+          "pen_severe": 86.6542685070972,
+          "B": 90.6432458986877,
+          "A": 177.2975144057849,
+          "on_ok": 5,
+          "sev_ok": 2
+        }
+      },
+      "models": [
+        "hgbr"
+      ],
+      "comparison_scope": "same fixed calibration; no inner-fold warm start for ALL family variants; compare mature OOT folds"
+    },
+    {
+      "name": "F_single_torch_nn_same_calibration",
+      "splits": {
+        "roll_aug25": {
+          "ME": 41.56274497474297,
+          "pen_ontime": 155.69267786396483,
+          "pen_severe": 162.0545712538458,
+          "B": 197.2554228387078,
+          "A": 359.3099940925536,
+          "on_ok": 3,
+          "sev_ok": 2
+        },
+        "roll_sep03": {
+          "ME": 42.18829961804127,
+          "pen_ontime": 88.63840817606429,
+          "pen_severe": 120.5344155761253,
+          "B": 130.82670779410557,
+          "A": 251.36112337023087,
+          "on_ok": 3,
+          "sev_ok": 0
+        },
+        "hold_sep12": {
+          "ME": 48.666837166643774,
+          "pen_ontime": 56.613125015919145,
+          "pen_severe": 60.33331337675389,
+          "B": 105.27996218256291,
+          "A": 165.6132755593168,
+          "on_ok": 6,
+          "sev_ok": 4
+        },
+        "pooled_oof": {
+          "ME": 44.24907625275125,
+          "pen_ontime": 81.32234418213682,
+          "pen_severe": 110.51299699717292,
+          "B": 125.57142043488807,
+          "A": 236.084417432061,
+          "on_ok": 3,
+          "sev_ok": 1
+        }
+      },
+      "models": [
+        "torch_nn"
+      ],
+      "comparison_scope": "same fixed calibration; no inner-fold warm start for ALL family variants; compare mature OOT folds"
+    },
+    {
+      "name": "F_single_linear_quantile_same_calibration",
+      "splits": {
+        "roll_aug25": {
+          "ME": 68.0795564568489,
+          "pen_ontime": 24.325320749152056,
+          "pen_severe": 56.81695804035863,
+          "B": 92.40487720600096,
+          "A": 149.2218352463596,
+          "on_ok": 7,
+          "sev_ok": 4
+        },
+        "roll_sep03": {
+          "ME": 55.14301526662078,
+          "pen_ontime": 19.344025528016616,
+          "pen_severe": 45.222387479338934,
+          "B": 74.4870407946374,
+          "A": 119.70942827397633,
+          "on_ok": 7,
+          "sev_ok": 3
+        },
+        "hold_sep12": {
+          "ME": 63.56348248238666,
+          "pen_ontime": 6.857303449729512,
+          "pen_severe": 27.458397170994466,
+          "B": 70.42078593211617,
+          "A": 97.87918310311065,
+          "on_ok": 7,
+          "sev_ok": 4
+        },
+        "pooled_oof": {
+          "ME": 62.035996236795825,
+          "pen_ontime": 0.0,
+          "pen_severe": 39.03646017192428,
+          "B": 62.035996236795825,
+          "A": 101.07245640872011,
+          "on_ok": 8,
+          "sev_ok": 4
+        }
+      },
+      "models": [
+        "linear_quantile"
+      ],
+      "comparison_scope": "same fixed calibration; no inner-fold warm start for ALL family variants; compare mature OOT folds"
+    },
+    {
+      "name": "F_without_lgbm_same_calibration",
+      "splits": {
+        "roll_aug25": {
+          "ME": 57.973139566546934,
+          "pen_ontime": 61.88110920445866,
+          "pen_severe": 97.77453445175239,
+          "B": 119.85424877100559,
+          "A": 217.628783222758,
+          "on_ok": 6,
+          "sev_ok": 4
+        },
+        "roll_sep03": {
+          "ME": 40.45771489846484,
+          "pen_ontime": 52.233166269700874,
+          "pen_severe": 93.51027272095683,
+          "B": 92.69088116816572,
+          "A": 186.20115388912257,
+          "on_ok": 3,
+          "sev_ok": 0
+        },
+        "hold_sep12": {
+          "ME": 54.01801744831735,
+          "pen_ontime": 24.9763515441882,
+          "pen_severe": 39.516998288596206,
+          "B": 78.99436899250556,
+          "A": 118.51136728110177,
+          "on_ok": 6,
+          "sev_ok": 4
+        },
+        "pooled_oof": {
+          "ME": 50.54126952113708,
+          "pen_ontime": 23.2884350428455,
+          "pen_severe": 71.21298671780535,
+          "B": 73.82970456398257,
+          "A": 145.04269128178794,
+          "on_ok": 4,
+          "sev_ok": 3
+        }
+      },
+      "models": [
+        "xgb_q",
+        "catboost_q",
+        "hgbr",
+        "torch_nn",
+        "linear_quantile"
+      ],
+      "comparison_scope": "same fixed calibration; no inner-fold warm start for ALL family variants; compare mature OOT folds"
+    },
+    {
+      "name": "F_without_xgb_q_same_calibration",
+      "splits": {
+        "roll_aug25": {
+          "ME": 49.85466129317615,
+          "pen_ontime": 90.2104380099571,
+          "pen_severe": 124.40601050211069,
+          "B": 140.06509930313325,
+          "A": 264.47110980524394,
+          "on_ok": 4,
+          "sev_ok": 3
+        },
+        "roll_sep03": {
+          "ME": 41.959230335276004,
+          "pen_ontime": 51.44761315687002,
+          "pen_severe": 88.35428171306724,
+          "B": 93.40684349214602,
+          "A": 181.76112520521326,
+          "on_ok": 4,
+          "sev_ok": 0
+        },
+        "hold_sep12": {
+          "ME": 55.43050731188501,
+          "pen_ontime": 21.2165390290171,
+          "pen_severe": 36.46214579698329,
+          "B": 76.64704634090211,
+          "A": 113.1091921378854,
+          "on_ok": 7,
+          "sev_ok": 4
+        },
+        "pooled_oof": {
+          "ME": 49.06313814790346,
+          "pen_ontime": 31.350223708617897,
+          "pen_severe": 78.7065180600895,
+          "B": 80.41336185652136,
+          "A": 159.11987991661084,
+          "on_ok": 4,
+          "sev_ok": 2
+        }
+      },
+      "models": [
+        "lgbm",
+        "catboost_q",
+        "hgbr",
+        "torch_nn",
+        "linear_quantile"
+      ],
+      "comparison_scope": "same fixed calibration; no inner-fold warm start for ALL family variants; compare mature OOT folds"
+    },
+    {
+      "name": "F_without_catboost_q_same_calibration",
+      "splits": {
+        "roll_aug25": {
+          "ME": 55.64145573202805,
+          "pen_ontime": 86.19275713109454,
+          "pen_severe": 117.09765694458002,
+          "B": 141.8342128631226,
+          "A": 258.9318698077026,
+          "on_ok": 6,
+          "sev_ok": 4
+        },
+        "roll_sep03": {
+          "ME": 38.53818196960165,
+          "pen_ontime": 86.67851747272131,
+          "pen_severe": 110.839352500766,
+          "B": 125.21669944232296,
+          "A": 236.05605194308896,
+          "on_ok": 3,
+          "sev_ok": 0
+        },
+        "hold_sep12": {
+          "ME": 54.559981200859795,
+          "pen_ontime": 22.885196374622385,
+          "pen_severe": 38.0533999687411,
+          "B": 77.44517757548218,
+          "A": 115.49857754422328,
+          "on_ok": 7,
+          "sev_ok": 4
+        },
+        "pooled_oof": {
+          "ME": 49.35124195721605,
+          "pen_ontime": 38.61420340159944,
+          "pen_severe": 82.79120784174275,
+          "B": 87.96544535881549,
+          "A": 170.75665320055822,
+          "on_ok": 4,
+          "sev_ok": 3
+        }
+      },
+      "models": [
+        "lgbm",
+        "xgb_q",
+        "hgbr",
+        "torch_nn",
+        "linear_quantile"
+      ],
+      "comparison_scope": "same fixed calibration; no inner-fold warm start for ALL family variants; compare mature OOT folds"
+    },
+    {
+      "name": "F_without_hgbr_same_calibration",
+      "splits": {
+        "roll_aug25": {
+          "ME": 55.83790655020272,
+          "pen_ontime": 71.02472837654577,
+          "pen_severe": 106.41645780100961,
+          "B": 126.86263492674848,
+          "A": 233.2790927277581,
+          "on_ok": 6,
+          "sev_ok": 4
+        },
+        "roll_sep03": {
+          "ME": 40.00933985935782,
+          "pen_ontime": 63.5834886953286,
+          "pen_severe": 98.59706974761005,
+          "B": 103.59282855468642,
+          "A": 202.18989830229646,
+          "on_ok": 4,
+          "sev_ok": 0
+        },
+        "hold_sep12": {
+          "ME": 54.29198578549713,
+          "pen_ontime": 22.757789529952277,
+          "pen_severe": 37.866334742459586,
+          "B": 77.04977531544941,
+          "A": 114.916110057909,
+          "on_ok": 6,
+          "sev_ok": 4
+        },
+        "pooled_oof": {
+          "ME": 49.82699474935666,
+          "pen_ontime": 28.370360302171772,
+          "pen_severe": 75.33489123628725,
+          "B": 78.19735505152843,
+          "A": 153.53224628781567,
+          "on_ok": 5,
+          "sev_ok": 3
+        }
+      },
+      "models": [
+        "lgbm",
+        "xgb_q",
+        "catboost_q",
+        "torch_nn",
+        "linear_quantile"
+      ],
+      "comparison_scope": "same fixed calibration; no inner-fold warm start for ALL family variants; compare mature OOT folds"
+    },
+    {
+      "name": "F_without_torch_nn_same_calibration",
+      "splits": {
+        "roll_aug25": {
+          "ME": 55.79633982387867,
+          "pen_ontime": 79.57180424303334,
+          "pen_severe": 112.4413632882444,
+          "B": 135.368144066912,
+          "A": 247.80950735515643,
+          "on_ok": 6,
+          "sev_ok": 4
+        },
+        "roll_sep03": {
+          "ME": 46.85029017097875,
+          "pen_ontime": 29.005028862381597,
+          "pen_severe": 68.03070265256545,
+          "B": 75.85531903336035,
+          "A": 143.8860216859258,
+          "on_ok": 6,
+          "sev_ok": 0
+        },
+        "hold_sep12": {
+          "ME": 61.32056135279768,
+          "pen_ontime": 12.656619592964713,
+          "pen_severe": 25.957025269676272,
+          "B": 73.9771809457624,
+          "A": 99.93420621543868,
+          "on_ok": 7,
+          "sev_ok": 4
+        },
+        "pooled_oof": {
+          "ME": 54.62357054476192,
+          "pen_ontime": 15.282048622256738,
+          "pen_severe": 63.76288615764999,
+          "B": 69.90561916701866,
+          "A": 133.66850532466864,
+          "on_ok": 5,
+          "sev_ok": 3
+        }
+      },
+      "models": [
+        "lgbm",
+        "xgb_q",
+        "catboost_q",
+        "hgbr",
+        "linear_quantile"
+      ],
+      "comparison_scope": "same fixed calibration; no inner-fold warm start for ALL family variants; compare mature OOT folds"
+    },
+    {
+      "name": "F_without_linear_quantile_same_calibration",
+      "splits": {
+        "roll_aug25": {
+          "ME": 52.33221068902836,
+          "pen_ontime": 103.42251975415728,
+          "pen_severe": 132.64888616854074,
+          "B": 155.75473044318562,
+          "A": 288.40361661172636,
+          "on_ok": 4,
+          "sev_ok": 3
+        },
+        "roll_sep03": {
+          "ME": 40.77428612942569,
+          "pen_ontime": 58.328334237910724,
+          "pen_severe": 93.28338580214917,
+          "B": 99.10262036733641,
+          "A": 192.3860061694856,
+          "on_ok": 4,
+          "sev_ok": 0
+        },
+        "hold_sep12": {
+          "ME": 54.31279566657062,
+          "pen_ontime": 26.978508004259496,
+          "pen_severe": 39.41448335368284,
+          "B": 81.29130367083012,
+          "A": 120.70578702451296,
+          "on_ok": 6,
+          "sev_ok": 4
+        },
+        "pooled_oof": {
+          "ME": 49.02418728978938,
+          "pen_ontime": 39.79924094116372,
+          "pen_severe": 83.44953778270103,
+          "B": 88.8234282309531,
+          "A": 172.27296601365413,
+          "on_ok": 4,
+          "sev_ok": 2
+        }
+      },
+      "models": [
+        "lgbm",
+        "xgb_q",
+        "catboost_q",
+        "hgbr",
+        "torch_nn"
+      ],
+      "comparison_scope": "same fixed calibration; no inner-fold warm start for ALL family variants; compare mature OOT folds"
+    }
+  ],
+  "bootstrap_95ci": {
+    "roll_aug25": {
+      "n_rows": 797033,
+      "n_days": 9,
+      "n_boot": 1000,
+      "method": {
+        "package": "joint_carrier_stratified_empirical_resampling",
+        "day": "calendar_day_block_resampling",
+        "penalty_aggregation": "sum_over_present_carriers",
+        "scope": "fixed_predictions_only; no model-training or temporal-shift guarantee",
+        "day_limitations": "Does not preserve dependence across calendar days; few days imply unstable intervals"
+      },
+      "day_missing_carrier_replicates": 0,
+      "package_stratified_ci95": {
+        "ME": {
+          "mean": 95.43684860551558,
+          "std": 0.07145365693810975,
+          "ci95_lo": 95.3021111689661,
+          "ci95_hi": 95.57401249823545
+        },
+        "pen_ontime": {
+          "mean": 5.246018286388449,
+          "std": 0.912591436561691,
+          "ci95_lo": 3.548978764194098,
+          "ci95_hi": 7.071228432384613
+        },
+        "pen_severe": {
+          "mean": 28.471733371576878,
+          "std": 1.1165487653208221,
+          "ci95_lo": 26.438425443419135,
+          "ci95_hi": 30.74997528251087
+        },
+        "A": {
+          "mean": 129.1546002634809,
+          "std": 1.8229531535520063,
+          "ci95_lo": 125.63056464193583,
+          "ci95_hi": 132.7898632418464
+        }
+      },
+      "day_block_ci95": {
+        "ME": {
+          "mean": 95.45455809698157,
+          "std": 1.434635002600451,
+          "ci95_lo": 92.62456443351931,
+          "ci95_hi": 98.27786757808235
+        },
+        "pen_ontime": {
+          "mean": 5.895549839611309,
+          "std": 5.228714322762848,
+          "ci95_lo": 0.0,
+          "ci95_hi": 18.06224500010735
+        },
+        "pen_severe": {
+          "mean": 30.024226454238182,
+          "std": 5.946241432117029,
+          "ci95_lo": 20.263547961546664,
+          "ci95_hi": 43.7428184277609
+        },
+        "A": {
+          "mean": 131.37433439083105,
+          "std": 9.817856858414668,
+          "ci95_lo": 117.90481507934584,
+          "ci95_hi": 154.04194666301314
+        }
+      }
+    },
+    "roll_sep03": {
+      "n_rows": 899162,
+      "n_days": 9,
+      "n_boot": 1000,
+      "method": {
+        "package": "joint_carrier_stratified_empirical_resampling",
+        "day": "calendar_day_block_resampling",
+        "penalty_aggregation": "sum_over_present_carriers",
+        "scope": "fixed_predictions_only; no model-training or temporal-shift guarantee",
+        "day_limitations": "Does not preserve dependence across calendar days; few days imply unstable intervals"
+      },
+      "day_missing_carrier_replicates": 0,
+      "package_stratified_ci95": {
+        "ME": {
+          "mean": 40.4214136519383,
+          "std": 0.054657585852285355,
+          "ci95_lo": 40.31223092830093,
+          "ci95_hi": 40.528836030995954
+        },
+        "pen_ontime": {
+          "mean": 60.70770144575959,
+          "std": 1.2088776836994621,
+          "ci95_lo": 58.28415766346859,
+          "ci95_hi": 62.98834551168293
+        },
+        "pen_severe": {
+          "mean": 95.481654384342,
+          "std": 2.5118318988028983,
+          "ci95_lo": 90.30147114209973,
+          "ci95_hi": 100.39986782502974
+        },
+        "A": {
+          "mean": 196.6107694820399,
+          "std": 3.078191115998016,
+          "ci95_lo": 190.58894045668714,
+          "ci95_hi": 202.78257682012367
+        }
+      },
+      "day_block_ci95": {
+        "ME": {
+          "mean": 40.42405274352835,
+          "std": 0.9843945078951085,
+          "ci95_lo": 38.65003916179579,
+          "ci95_hi": 42.58421008892393
+        },
+        "pen_ontime": {
+          "mean": 63.88086307203412,
+          "std": 15.594678771107443,
+          "ci95_lo": 36.481654224901924,
+          "ci95_hi": 97.0096942590527
+        },
+        "pen_severe": {
+          "mean": 96.44863057440836,
+          "std": 8.277023221116318,
+          "ci95_lo": 80.79170658694773,
+          "ci95_hi": 114.05348794971673
+        },
+        "A": {
+          "mean": 200.7535463899708,
+          "std": 22.378845132325317,
+          "ci95_lo": 161.80889331063213,
+          "ci95_hi": 250.74116317922764
+        }
+      }
+    },
+    "hold_sep12": {
+      "n_rows": 904093,
+      "n_days": 9,
+      "n_boot": 1000,
+      "method": {
+        "package": "joint_carrier_stratified_empirical_resampling",
+        "day": "calendar_day_block_resampling",
+        "penalty_aggregation": "sum_over_present_carriers",
+        "scope": "fixed_predictions_only; no model-training or temporal-shift guarantee",
+        "day_limitations": "Does not preserve dependence across calendar days; few days imply unstable intervals"
+      },
+      "day_missing_carrier_replicates": 0,
+      "package_stratified_ci95": {
+        "ME": {
+          "mean": 54.746962401013384,
+          "std": 0.05343462091288498,
+          "ci95_lo": 54.6438049623667,
+          "ci95_hi": 54.85091140050468
+        },
+        "pen_ontime": {
+          "mean": 22.43260241314105,
+          "std": 0.4411323889598827,
+          "ci95_lo": 21.58474144593549,
+          "ci95_hi": 23.29312976108872
+        },
+        "pen_severe": {
+          "mean": 37.534999971533914,
+          "std": 0.739299611985703,
+          "ci95_lo": 36.14349368053356,
+          "ci95_hi": 39.00504589791502
+        },
+        "A": {
+          "mean": 114.71456478568834,
+          "std": 0.9451581399414597,
+          "ci95_lo": 113.00627415730541,
+          "ci95_hi": 116.5200829918697
+        }
+      },
+      "day_block_ci95": {
+        "ME": {
+          "mean": 54.7349566646778,
+          "std": 0.8637826076011248,
+          "ci95_lo": 53.04766730388077,
+          "ci95_hi": 56.446362846550045
+        },
+        "pen_ontime": {
+          "mean": 24.284978689144896,
+          "std": 6.866968305318065,
+          "ci95_lo": 12.514761753958668,
+          "ci95_hi": 38.97707124248754
+        },
+        "pen_severe": {
+          "mean": 37.81768907762528,
+          "std": 6.978984840314067,
+          "ci95_lo": 23.64987654386857,
+          "ci95_hi": 51.272141629804636
+        },
+        "A": {
+          "mean": 116.83762443144798,
+          "std": 12.866410264722658,
+          "ci95_lo": 93.21246398476922,
+          "ci95_hi": 143.15566212654133
+        }
+      }
+    },
+    "pooled_oof": {
+      "n_rows": 2600288,
+      "n_days": 27,
+      "n_boot": 1000,
+      "method": {
+        "package": "joint_carrier_stratified_empirical_resampling",
+        "day": "calendar_day_block_resampling",
+        "penalty_aggregation": "sum_over_present_carriers",
+        "scope": "fixed_predictions_only; no model-training or temporal-shift guarantee",
+        "day_limitations": "Does not preserve dependence across calendar days; few days imply unstable intervals"
+      },
+      "day_missing_carrier_replicates": 0,
+      "package_stratified_ci95": {
+        "ME": {
+          "mean": 62.264596600063506,
+          "std": 0.03686147708791239,
+          "ci95_lo": 62.19278412713845,
+          "ci95_hi": 62.33642926079458
+        },
+        "pen_ontime": {
+          "mean": 2.509887593351159,
+          "std": 0.1353078284938505,
+          "ci95_lo": 2.246543734415782,
+          "ci95_hi": 2.7840544834749763
+        },
+        "pen_severe": {
+          "mean": 44.52731750663419,
+          "std": 0.7800322594665305,
+          "ci95_lo": 43.13771051700124,
+          "ci95_hi": 46.248305114897406
+        },
+        "A": {
+          "mean": 109.30180170004887,
+          "std": 0.7843506162389313,
+          "ci95_lo": 107.90945438314824,
+          "ci95_hi": 111.02165891508369
+        }
+      },
+      "day_block_ci95": {
+        "ME": {
+          "mean": 62.43023232089021,
+          "std": 4.436094480709143,
+          "ci95_lo": 53.659902339533495,
+          "ci95_hi": 70.91030432042753
+        },
+        "pen_ontime": {
+          "mean": 4.647678035745125,
+          "std": 5.335777847530652,
+          "ci95_lo": 0.0,
+          "ci95_hi": 18.994764895504016
+        },
+        "pen_severe": {
+          "mean": 45.342134502110724,
+          "std": 8.001887806385417,
+          "ci95_lo": 31.912180888681956,
+          "ci95_hi": 62.49113043253693
+        },
+        "A": {
+          "mean": 112.42004485874605,
+          "std": 9.401814895682735,
+          "ci95_lo": 98.12902366171804,
+          "ci95_hi": 134.59324717468846
+        }
+      }
+    }
+  }
+}

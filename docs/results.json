@@ -1,0 +1,79 @@
+{
+  "project": "JASMINE / F4",
+  "evaluation": "local out-of-time validation; smaller scores are better",
+  "oof_rows": 2600288,
+  "pooled": {
+    "ME": 62.26432312191125,
+    "pen_ontime": 2.5112730276439788,
+    "pen_severe": 44.321444453552644,
+    "B": 64.77559614955523,
+    "A": 109.09704060310787,
+    "mean_y": 168.82894856582553,
+    "mean_T": 231.09327168773677
+  },
+  "splits": {
+    "roll_aug25": {
+      "achieved_A": 128.9381973516229,
+      "achieved_ME": 95.43405583657,
+      "achieved_pen_on": 5.3015779383571715,
+      "achieved_pen_sev": 28.202563576695745
+    },
+    "roll_sep03": {
+      "achieved_A": 196.67281299268217,
+      "achieved_ME": 40.41983727044368,
+      "achieved_pen_on": 60.711517459878905,
+      "achieved_pen_sev": 95.54145826235958
+    },
+    "hold_sep12": {
+      "achieved_A": 114.65995748908011,
+      "achieved_ME": 54.74779552178015,
+      "achieved_pen_on": 22.367034356776507,
+      "achieved_pen_sev": 37.54512761052345
+    }
+  },
+  "seed": 42,
+  "models": [
+    "lgbm",
+    "xgb_q",
+    "catboost_q",
+    "hgbr",
+    "torch_nn",
+    "linear_quantile"
+  ],
+  "oof_run_id": "4481a8e7bf9246edaa49dfa2895a6b83",
+  "test_run_id": "dc40f6b1e2dd499ca1f9f2604ba27230",
+  "train_source_sha256": {
+    "scripts/restore_repair.py": "2a185aa4625a86949124e800551187bd07f6c7192039c382a6137afa5b06649a",
+    "scripts/run_pipeline.py": "c30a0cc5d9901c68998eda906624c8972009259b12e2b12554a460a6aa2b5d3b",
+    "scripts/run_v5_ablation_and_ci.py": "07b7bc5a1864e96f4bb51c9ed676b7ac6185af1ebfa80ec2d2b11be482561c49",
+    "scripts/v2_pipeline.py": "596a05c70b05a0b9ed552608753b73d7385b3fe12e8a01b74e4affeed8ad9f10",
+    "src/__init__.py": "37491fcc1d7ef66f5aceeb810d70a48785c9b957365101ddca0f291e02854a0b",
+    "src/artifact_io.py": "49432f84edcebd2f0b4aff33710214698921cc372f12383fe87088fc6ac0a164",
+    "src/bounds_analysis.py": "edd23ca87a3eb8702f8bcd67208f719b568e61fead7364a83c197ac90f201c15",
+    "src/calibrate.py": "41039bad0439598a348214a5ab64936ad2477e226c3308a82f73cf2735abe879",
+    "src/censoring.py": "aea0346a11a83b57d8d55440ffb79122a9d2245c3f6c1607a2f3a5a8d2c6795e",
+    "src/config.py": "39a8f92c094c07240c9976e5d70ff5be0460cf97bc5f7f275350692f7c9e1b9b",
+    "src/cv_split.py": "0fb11f36d8489cb8aa1a5c74c905289181e39e54d03ce46f4da31a4c6a89f543",
+    "src/data_prep.py": "0153b396392ecab8c033371e6cc5e724abaea933ec88fccfaf11eee21350ae89",
+    "src/features.py": "ae18d01c131549f62d992b28a379ef0b4b05ae4faa51477913a4a8613ceaf7ff",
+    "src/metrics.py": "70129a430012739b94e36172343de7aac5035a71c78a33c7feffc2c5e2bcf816",
+    "src/models/__init__.py": "43fb229e1db7757312f928ba4b0de7c74f3cc5345b7aa667aba4f8962a58d53e",
+    "src/models/catboost_q.py": "403a7a780a0013dafa718bd9f586c85e4f7b2ddde0637bbf6cb91ed57b471f52",
+    "src/models/ensemble.py": "e38bf3432287ef5c715de6251b627a0d948f97631322a619ab1224e41c50f869",
+    "src/models/hgbr.py": "9c9ab7b04baacce71af15455eb7e63d2276cb9c7048cb9f14f954e3dfbb6e769",
+    "src/models/lgbm.py": "0fdb2f29d3562fbfa3e8e3d3263e3c0dc202d82c9aaf08898563115529d2d84b",
+    "src/models/linear_quantile.py": "2b8348be122dbc8d886faf280faf673980adbc64a10d9f5a87979c14e494b650",
+    "src/models/torch_nn.py": "b37cbf127cbf4f03a8a7b74bd0c1d860adf929bba724371af6988de7a4cc3d7a",
+    "src/models/xgb_q.py": "2ed4d1b0810e67e45580180e3cd35181078f9d7cfa410d63ff3c6a49381882b7",
+    "src/predict_test.py": "e0acd0435e75329f76e6269f89b210f402f74ee116b2a25257dbe0dfd4020ae5",
+    "src/run_baseline.py": "be550bc4f8d966e0f10d81e8c2ac4400268fb0e86df70f3ebbb404c949db5b15",
+    "src/stage_stats.py": "6ae03512f40a547f3a1ce8a73fc99d1c6ac8964dadf6cf2b635170d21738723a",
+    "src/tail_classifier.py": "a609151573b7024f9d31b954c79ced727d4843aca5ddac455b2bd93a5871025e",
+    "src/temporal_validation.py": "e85de558fe2c846e80009deef32755ffdb357f3c232af8cd398c87f9a0f132dd",
+    "src/train_pipeline.py": "62585dbfe7fc71b51089df41d7744b07066b5269d0338099c936fc7e2eccd380"
+  },
+  "test_rows": 911415,
+  "submission_sha256": "40fe92674c1eb534ecfae1d7eb77c23d39ccb097a7ef5942c52edeb7cf5de32a",
+  "report_sha256": "693290e7665c011d4fd30c55dcbac1d3f0c94897da6bd2fc693f268e568c13a3",
+  "archive_sha256": "2e624f1618a005d9a416f12fa38f434edde63d12333f657f036f74476474147a"
+}

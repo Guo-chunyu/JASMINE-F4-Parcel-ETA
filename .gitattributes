@@ -1,0 +1,4 @@
+# Preserve the exact production source bytes used for artifact provenance.
+*.py -text
+*.docx binary
+*.pdf binary

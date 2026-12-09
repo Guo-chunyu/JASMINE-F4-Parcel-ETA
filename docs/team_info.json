@@ -1,0 +1,12 @@
+{
+  "work_title": "履约有期——跨境包裹时效承诺预测与风险校准",
+  "team_name": "JASMINE",
+  "member_count": 2,
+  "member_roles": [
+    "成员一：负责全部技术工作，包括数据处理、建模、校准、验证及预测结果生成。",
+    "成员二：负责报告撰写与数据调研。"
+  ],
+  "model_version": null,
+  "human_hours": null,
+  "ai_cost": null
+}

@@ -1,0 +1,60 @@
+[project]
+name = "shein-f4"
+version = "0.5.1"
+description = "F4 Package Arrival Prediction — V5 correctness and reproducibility repair"
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+
+# Single-environment installation (Linux or Windows, CPU or CUDA):
+#   pip install -e ".[pdf]"
+#   # Optional CUDA PyTorch (recommended for torch_nn; automatically falls back to CPU if absent):
+#   pip install --upgrade torch --index-url https://download.pytorch.org/whl/cu128
+#   # Optional environment overrides for multi-venv setups:
+#   #   F4_ROOT_DIR, F4_PRIMARY_PYTHON, F4_GPU_PYTHON, F4_PDF_PYTHON, F4_CUDA_BIN_DIR
+dependencies = [
+    "numpy>=2.2,<3.0",
+    "pandas>=2.2,<3.0",
+    "pyarrow>=18.0",
+    "scipy>=1.15",
+    "scikit-learn>=1.6",
+    "lightgbm>=4.5",
+    "xgboost>=3.0",
+    "catboost>=1.2",
+    "matplotlib>=3.10",
+    "tqdm>=4.66",
+    "joblib>=1.4",
+    "psutil>=6.0",
+    "pytest>=8.0",
+    "torch>=2.6",
+]
+
+[project.optional-dependencies]
+gpu = [
+    "torch>=2.6",
+]
+pdf = [
+    "pypdf>=5.0",
+]
+all = [
+    "torch>=2.6",
+    "pypdf>=5.0",
+]
+
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src", "src.*", "scripts", "scripts.*", "report", "report.*"]
+namespaces = true
+
+[tool.setuptools]
+include-package-data = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "tests_e2e"]
+pythonpath = ["."]
+filterwarnings = [
+    "ignore:The 'generic' unit for NumPy timedelta is deprecated:DeprecationWarning",
+]
